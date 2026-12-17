@@ -1231,7 +1231,7 @@ claims:
       label: HS + si-NC
       description: heat-stressed granulosa cells transfected with non-targeting control siRNA
   significance: significant
-  claim_type: quantitative_result
+  claim_type: qualitative_result
   asserted_strength: causal
   author_certainty: demonstrated
   conditions:
@@ -1272,7 +1272,7 @@ claims:
       label: HS + si-NC
       description: heat-stressed granulosa cells transfected with non-targeting control siRNA
   significance: significant
-  claim_type: quantitative_result
+  claim_type: qualitative_result
   asserted_strength: causal
   author_certainty: demonstrated
   conditions:
@@ -1971,7 +1971,7 @@ claims:
       label: HS + si-ALKBH5 + pcDNA3.1 empty vector
       description: heat-stressed granulosa cells co-transfected with si-ALKBH5 and empty pcDNA3.1 vector
   significance: significant
-  claim_type: quantitative_result
+  claim_type: qualitative_result
   asserted_strength: causal
   author_certainty: demonstrated
   conditions:
@@ -2171,7 +2171,7 @@ claims:
       label: HS + si-ALKBH5 + pcDNA3.1 empty vector
       description: heat-stressed granulosa cells co-transfected with si-ALKBH5 and empty pcDNA3.1 vector
   significance: significant
-  claim_type: quantitative_result
+  claim_type: qualitative_result
   asserted_strength: causal
   author_certainty: demonstrated
   conditions:
